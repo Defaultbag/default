@@ -40,7 +40,7 @@ async def discover_github_sources(session):
     if gh_token:
         headers["Authorization"] = f"Bearer {gh_token}"
 
-    api_search = "https://github.com/search/repositories"
+    api_search = "https://api.github.com/search/repositories"
 
     for q in queries:
         params = {"q": q, "sort": "updated", "order": "desc", "per_page": 10}
@@ -55,12 +55,12 @@ async def discover_github_sources(session):
                     if not full_name:
                         continue
                     candidates = [
-                        f"https://githubusercontent.com/{full_name}/{branch}/proxies/all/data.txt",
-                        f"https://githubusercontent.com/{full_name}/{branch}/proxies/all.txt",
-                        f"https://githubusercontent.com/{full_name}/{branch}/working_proxies.txt",
-                        f"https://githubusercontent.com/{full_name}/{branch}/socks5.txt",
-                        f"https://githubusercontent.com/{full_name}/{branch}/http.txt",
-                        f"https://githubusercontent.com/{full_name}/{branch}/proxy.txt",
+                        f"https://raw.githubusercontent.com/{full_name}/{branch}/proxies/all/data.txt",
+                        f"https://raw.githubusercontent.com/{full_name}/{branch}/proxies/all.txt",
+                        f"https://raw.githubusercontent.com/{full_name}/{branch}/working_proxies.txt",
+                        f"https://raw.githubusercontent.com/{full_name}/{branch}/socks5.txt",
+                        f"https://raw.githubusercontent.com/{full_name}/{branch}/http.txt",
+                        f"https://raw.githubusercontent.com/{full_name}/{branch}/proxy.txt",
                     ]
                     for cand_url in candidates:
                         try:
