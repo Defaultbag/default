@@ -1,0 +1,37 @@
+name: Proxy Scout Agent
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install aiohttp aiohttp-socks
+
+      - name: Run Proxy Scout Agent
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scout_agent.py
+
+      - name: Commit and push updated pool
+        run: |
+          git config user.name "ProxyScoutBot"
+          git config user.email "bot@github.com"
+          git add alive_pool.txt discovered_sources.txt
+          git commit -m "chore: update alive proxy pool" || exit 0
+          git push
