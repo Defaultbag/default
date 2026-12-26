@@ -94,7 +94,7 @@ async def check_one(proxy_url, sem):
         t0 = time.monotonic()
         try:
             conn = ProxyConnector.from_url(proxy_url, rdns=True)
-            timeout = aiohttp.ClientTimeout(total=8, connect=5)
+            timeout = aiohttp.ClientTimeout(total=18, connect=10)
             async with aiohttp.ClientSession(connector=conn, timeout=timeout) as sess:
                 async with sess.get(TEST_URL) as r:
                     if r.status == 200:
