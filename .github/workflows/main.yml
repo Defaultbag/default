@@ -32,6 +32,6 @@ jobs:
         run: |
           git config user.name "ProxyScoutBot"
           git config user.email "bot@github.com"
-          git add alive_pool.txt discovered_sources.txt
+          git add default.bag discovered_sources.txt
           git commit -m "chore: update alive proxy pool" || exit 0
           git push
