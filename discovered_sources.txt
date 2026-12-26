@@ -1,0 +1,4 @@
+https://githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt
+https://githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt
+https://githubusercontent.com/monosans/proxy-list/main/proxies/all.txt
+https://githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt
