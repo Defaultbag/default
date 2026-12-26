@@ -11,10 +11,10 @@ SOURCES_CACHE = "discovered_sources.txt"
 
 # Базовые проверенные источники + к ним агент сам добавит свежие из GitHub Search
 SEED_SOURCES = [
-    "https://githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt",
-    "https://githubusercontent.com/monosans/proxy-list/main/proxies/all.txt",
-    "https://githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt",
-    "https://githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+    "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt",
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt",
+    "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt",
+    "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
 ]
 
 # Проверочный URL для оценки реальной работоспособности прокси по HTTPS
