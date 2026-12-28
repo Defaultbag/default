@@ -5,10 +5,11 @@ https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/http.txt
 https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks5.txt
 https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt
 https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt
-https://raw.githubusercontent.com/proxmint/free-proxy-list/main/proxies/all.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/http.txt
 https://raw.githubusercontent.com/stormsia/proxy-list/main/http.txt
 https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt
 https://raw.githubusercontent.com/stormsia/proxy-list/main/working_proxies.txt
+https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/http.txt
+https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/socks5.txt
 https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt
 https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt
