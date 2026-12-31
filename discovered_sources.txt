@@ -1,11 +1,11 @@
-https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/http.txt
-https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt
 https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/all/data.txt
 https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt
 https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt
 https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/http.txt
 https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks5.txt
 https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt
+https://raw.githubusercontent.com/nffluaefoanr/PROXY-List/master/http.txt
+https://raw.githubusercontent.com/nffluaefoanr/PROXY-List/master/socks5.txt
 https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/main/http.txt
 https://raw.githubusercontent.com/stormsia/proxy-list/main/http.txt
