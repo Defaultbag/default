@@ -1,3 +1,4 @@
+https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/all.txt
 https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/all/data.txt
 https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt
 https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt
